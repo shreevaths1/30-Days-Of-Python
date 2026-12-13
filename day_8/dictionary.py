@@ -1,3 +1,10 @@
+# in dictionaries, 
+# Dictionary keys must be unique and hashable. 
+# Data types such as strings, integers, floats, and tuples containing 
+# only hashable elements can be used as keys. Mutable built-in containers 
+# such as lists, sets, and dictionaries cannot be used as keys because they are unhashable.
+# Dictionary values, on the other hand, can be of any data type and can contain duplicates.
+
 dog = {}
 print(dog)
 
