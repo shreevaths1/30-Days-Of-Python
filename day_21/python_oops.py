@@ -100,10 +100,30 @@ class Statistics:
         
 
 
-ages = [31, 26, 34, 37, 27, 26, 32, 32, 26, 27, 27, 24, 32, 33, 27, 25, 26, 38, 37, 31, 34, 24, 33, 29, 26]    
-data = Statistics(ages)
-data.describe()
+# ages = [31, 26, 34, 37, 27, 26, 32, 32, 26, 27, 27, 24, 32, 33, 27, 25, 26, 38, 37, 31, 34, 24, 33, 29, 26]    
+# data = Statistics(ages)
+# data.describe()
 
 # Some Flaws: 
 # try/except for checking if input is a list of integers / floats
 # what is there are more than one mode
+
+
+# Inheritance
+class Parent:
+    def __init__(self,name:str,age:int):
+        self.name = name
+        self.age = age
+
+    def interact(self):
+        return f"You are {self.name} who is {self.age} years old."
+
+class child(Parent):
+    name:str = 8
+    age:int = 9
+    height:int # This wont work
+
+d1 = child()
+print(d1.interact())
+
+# class child2(Parent):
