@@ -1,3 +1,7 @@
+# - self refers to the current object.
+# - . accesses something belonging to that object.
+# - name is the attribute we're accessing.
+
 import math
 class Statistics:
     def __init__(self,lst):
@@ -118,12 +122,38 @@ class Parent:
     def interact(self):
         return f"You are {self.name} who is {self.age} years old."
 
-class child(Parent):
-    name:str = 8
-    age:int = 9
-    height:int # This wont work
+# class child1(Parent):
+#     name:str = 8
+#     age:int = 9
+#     height:int # This wont work
 
-d1 = child()
-print(d1.interact())
+# d1 = child1()
+# print(d1.interact())
 
 # class child2(Parent):
+#     def __init__(self,name:str,age:str,height:int): # init function / constructor returns None
+#         super().__init__(name,age)
+#         self.height = height
+
+# d2 = child2("Sruthi",45,180)
+# print(d2.interact())
+# print(d2.height)
+
+# class child3(Parent):
+#     def __init__(self,name:str,age:str,height:int): # init function / constructor returns None
+#         super().__init__(name,age)
+#         self.height = height
+
+#     def interact(self):
+#         return f"You are {self.name} who is {self.age} years old and {self.height} cms tall."
+
+# d3 = child3("Sruthi",45,180)
+# print(d3.interact())
+# print(d3.height)
+
+class child4(Parent):
+    height:int = 45
+
+d4 = child4("Sruthi",110)
+print(d4.interact())
+print(d4.height)
