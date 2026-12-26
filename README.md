@@ -118,12 +118,13 @@ Developing SQL querying and analytical skills using the Chinook sample database.
 - Date and time calculations
 
 **Practice material:**
-<u>Part I</u>
+
+<ins>Part I</ins>
 - [PostgreSQL exercises](https://pgexercises.com/)
     - [Joins and Subqueries](https://pgexercises.com/questions/joins/)
     - [Aggregations and window functions](https://pgexercises.com/questions/aggregates/)
 
-<u>Part II</u>
+<ins>Part II</ins>
 - `chinook_database_create.sql` – Database creation script.
 - `chinook_first_test.sql` – Initial database validation queries.
 - `chinook_sql_analysis.sql` – Analytical SQL exercises and solutions.
