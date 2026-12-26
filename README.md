@@ -135,7 +135,7 @@ Dataset: [Chinook Database – GitHub](https://github.com/lerocha/chinook-databa
 | NumPy | Numerical computing |
 | Pandas | Data manipulation and analysis |
 | SQL | Database querying and analytics |
-| SQLite | Relational database practice |
+| PostgreSQL | Relational database practice |
 | Jupyter Notebook | Interactive coding and experimentation |
 | VS Code | Development environment |
 | Git & GitHub | Version control and progress tracking |
