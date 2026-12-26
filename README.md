@@ -119,12 +119,12 @@ Developing SQL querying and analytical skills using the Chinook sample database.
 
 **Practice material:**
 
-<ins>Part I</ins>
+**Part I (Not present in this repository)**
 - [PostgreSQL exercises](https://pgexercises.com/)
     - [Joins and Subqueries](https://pgexercises.com/questions/joins/)
     - [Aggregations and window functions](https://pgexercises.com/questions/aggregates/)
 
-<ins>Part II</ins>
+**Part II**
 - `chinook_database_create.sql` – Database creation script.
 - `chinook_first_test.sql` – Initial database validation queries.
 - `chinook_sql_analysis.sql` – Analytical SQL exercises and solutions.
